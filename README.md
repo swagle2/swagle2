@@ -2,7 +2,7 @@
 
 Student builder interested in reliable software, applied AI, data analysis, and products that solve real problems.
 
-**[Engineering portfolio →](https://github.com/swagle2/engineering-portfolio)** · Project case studies, design decisions, verification, and next steps.
+**[Personal website →](https://samman-wagle-portfolio.sammanwagle222.chatgpt.site)** · **[Visual portfolio →](https://samman-wagle-portfolio.sammanwagle222.chatgpt.site/portfolio.html)** · **[Engineering case studies →](https://github.com/swagle2/engineering-portfolio)**
 
 ## Selected work
 
